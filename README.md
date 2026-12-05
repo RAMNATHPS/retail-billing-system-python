@@ -16,7 +16,6 @@ A desktop retail billing application built with Python and Tkinter. It helps pre
 - `Retail Billing Application.ipynb` — application source code
 - `POWER POINT/RETAIL BILLING SYSTEM BY P.S.RAMNATH MINI PROJECT.pptx` — project presentation
 - `POWER POINT/RETAIL BILLING SYSTEM MENU CARD.pptx` — menu card
-- `POWER POINT/PHOTO/` — project images
 
 ## Requirements
 
